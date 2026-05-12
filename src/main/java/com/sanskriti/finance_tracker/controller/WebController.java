@@ -7,6 +7,6 @@ import org.springframework.web.bind.annotation.GetMapping;
 public class WebController {
     @GetMapping("/")
     public String index() {
-        return "redirect:/index.html";
+        return "redirect:/welcome.html";
     }
 }
